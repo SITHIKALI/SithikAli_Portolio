@@ -4,11 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Mohamad Sithik Ali - Developer{% endblock %}</title>
+    <title>{% block title %}Mohamad Sithik Ali | Portfolio{% endblock %}</title>
     {% load static %}
     {% load tailwind_tags %}
     {% tailwind_css %}
-    <link rel="icon" type="image/x-icon" href="{% static 'images/favicon.ico' %}">
+    <link rel="icon" type="image/png" href="{% static 'images/favicon.png' %}">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
@@ -228,7 +228,7 @@
             </div>
 
             <div class="border-t border-slate-800 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-gray-500 text-sm">© 2025 Mohamad Sithik Ali. Rights reserved.</p>
+                <p class="text-gray-500 text-sm">© {% now "Y" %} Mohamad Sithik Ali. Rights reserved.</p>
                 <div class="flex items-center gap-6">
                     <p class="text-gray-600 text-xs flex items-center gap-1">
                         Built with <i class="fas fa-heart text-teal-500/60 animate-pulse"></i> & Django

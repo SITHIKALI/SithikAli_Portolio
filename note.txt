@@ -1,0 +1,14 @@
+#Terminal 1: Run the Tailwind Compiler
+# 1. Activate the python virtual environment
+source venv/bin/activate
+
+# 2. Start the tailwind watch process
+python manage.py tailwind start
+
+
+#Terminal 2: Run the Django Development Server
+# 1. Activate the python virtual environment
+source venv/bin/activate
+
+# 2. Start the tailwind watch process
+python manage.py runserver
